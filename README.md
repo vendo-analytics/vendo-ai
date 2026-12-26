@@ -160,3 +160,6 @@ This project is licensed under the MIT License.
 - [Next.js Documentation](https://nextjs.org/docs)
 - [FastAPI Documentation](https://fastapi.tiangolo.com)
 - [Firebase Documentation](https://firebase.google.com/docs)
+
+- [Vendo Marketing Data Platform](https://vendodata.com)
+- [Vendo Open Source Hub](https://vendodata.com/open-source)
